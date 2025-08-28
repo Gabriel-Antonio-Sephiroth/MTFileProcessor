@@ -1,0 +1,65 @@
+路径假例
+/安全/井工三矿/19491001100130/测点基本信息表
+/安全/井工一矿/19491001100130/测点基本信息表
+/人员/井工三矿/19491001100130/测点基本信息表
+/人员/井工一矿/19491001100130/测点基本信息表
+
+安全：
+测点基本信息表
+分站基本信息表
+测点实时信息表
+分站实时信息表
+测点统计信息表
+测点异常信息表
+
+人员：
+区域基本信息表
+分站基本信息表
+人员基本信息表
+交接班基本信息表
+井下人员实时信息表
+超时报警信息表
+超员报警信息表
+限制区域报警信息表
+人员求救信息表
+分站运行状态信息表
+
+src/main/java/com/mtprocessor/model/
+├── BaseMTData.java              # 基础数据模型
+├── SensorBasicInfo.java         # 测点基本信息表
+├── StationBasicInfo.java        # 分站基本信息表
+├── SensorRealTimeData.java      # 测点实时信息表
+├── StationRealTimeData.java     # 分站实时信息表
+├── SensorStatisticsData.java    # 测点统计信息表
+└── SensorExceptionData.java     # 测点异常信息表
+
+src/
+└── main/
+    ├── java/
+    │   └── com/
+    │       └── mtprocessor/
+    │           ├── ApplicationDemo.java
+    │           ├── config/
+    │           │   └── ConfigReader.java
+    │           ├── model/
+    │           │   ├── BaseDataModel.java
+    │           │   ├── SensorBasicInfo.java
+    │           │   ├── StationBasicInfo.java
+    │           │   ├── SensorRealTimeData.java
+    │           │   ├── StationRealTimeData.java
+    │           │   ├── SensorStatisticsData.java
+    │           │   └── SensorExceptionData.java
+    │           ├── processor/
+    │           │   ├── FileProcessor.java
+    │           │   ├── SensorInfoProcessor.java
+    │           │   ├── StationInfoProcessor.java
+    │           │   ├── SensorRealTimeProcessor.java
+    │           │   ├── StationRealTimeProcessor.java
+    │           │   ├── SensorStatisticsProcessor.java
+    │           │   └── SensorAlarmProcessor.java
+    │           └── util/
+    │               ├── FileUtils.java
+    │               ├── DateTimeUtils.java
+    │               └── Constants.java
+    └── resources/
+        └── config.file
